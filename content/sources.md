@@ -261,3 +261,14 @@ How to use: pick one or two entries that fit the post. Put the link on the publi
   Quote: "Pine bark beetles are insects that normally attack stressed and dying pine trees, and usually do not infest trees that are otherwise healthy and vigorous."
   Use for: Pine bark beetles normally attack stressed and dying pines and usually do not infest healthy, vigorous trees.
   Checked: 2026-12-03, HTTP 200
+
+## Not supported by any checked source: do not state these as fact
+
+Looked for on 2026-12-03 and not found on any allowed publisher's page. Leave them out, even if the topic queue asks for them.
+
+- Entry 17 (Bradford pear): a Georgia "bounty" or replacement program for Bradford pears; the chemical name trimethylamine for the smell.
+- Entries 16 and 20 (stumps): Epsom salt as a way to kill or rot a stump.
+- Entry 22 (pines): a "one-third live crown rule" in those words. The checked pages say that pines may die if more than half the foliage is removed (UGA) and that two-thirds of the tree's height should keep living branches (Maryland).
+- Entry 24 (stump grinder rental): rental prices, grinder safety rules, and the number 811 by name. The checked state page says that excavators using mechanized equipment must ask for a utility locate.
+- Entry 25 and any oak post: oak wilt as a common Georgia problem. UGA says oak wilt is rare in Georgia.
+- Entry 29 (peach trees): "late February" and "40 percent". The checked pages say "winter season" and four scaffold limbs.
