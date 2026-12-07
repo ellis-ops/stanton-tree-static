@@ -90,6 +90,8 @@ how a position 10.7 becomes a #3 and a position 18 becomes page 1.
    normal price plus 20 to 40 percent, added once. Every job includes chipping the brush and raking up;
    hauling the logs and wood away is an extra line.
 
+11. **Name all six counties (Stefan, 7 Dec 2026).** When a post names the counties the company works in, name Cobb, Fulton, DeKalb, Cherokee, Gwinnett and Forsyth. Never leave out DeKalb: the base is in Chamblee, in DeKalb County. Do not state how many counties that is.
+
 ## Humanizer pass: the checklist every post must clear
 
 Based on Wikipedia's "Signs of AI writing" guide. Run it on the finished draft, not the outline.
