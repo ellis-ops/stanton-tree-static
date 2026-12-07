@@ -83,6 +83,12 @@ how a position 10.7 becomes a #3 and a position 18 becomes page 1.
    "professional tree removal", "a licensed tree removal crew". Stump and trimming posts keep
    their own pillar link; the tree removal link is in addition to it. Rule 1 still stands:
    "tree removal" plus a city name never goes in a post's title or H1, it is anchor text only.
+10. **Prices come only from the site's one price table (Stefan, 6 Dec 2026).** Use only the prices
+   already on `/how-much-does-tree-removal-cost-in-atlanta-2026-price-guide/`, `/stump-grinding-cost-atlanta/`,
+   `/tree-trimming-cost-atlanta/` and `/crane-tree-removal/` (read them in the repo before writing), and
+   never make up a new price band or present another company's number as ours. Emergency work is the
+   normal price plus 20 to 40 percent, added once. Every job includes chipping the brush and raking up;
+   hauling the logs and wood away is an extra line.
 
 ## Humanizer pass: the checklist every post must clear
 
