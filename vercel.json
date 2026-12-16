@@ -1,9 +1,39 @@
 {
   "redirects": [
-    { "source": "/tree-removal-service-marietta", "destination": "/tree-removal-service-in-marietta-ga/", "permanent": true },
-    { "source": "/tree-removal-service-marietta/", "destination": "/tree-removal-service-in-marietta-ga/", "permanent": true },
-    { "source": "/tree-removal-trimming-stump-grinding-marietta-ga", "destination": "/tree-removal-service-in-marietta-ga/", "permanent": true },
-    { "source": "/tree-removal-trimming-stump-grinding-marietta-ga/", "destination": "/tree-removal-service-in-marietta-ga/", "permanent": true },
-    { "source": "/:path((?!api/)(?!assets/)(?!.*\\.[a-zA-Z0-9]+$).*[^/])", "destination": "/:path/", "permanent": true }
+    {
+      "source": "/tree-removal-service-marietta",
+      "destination": "/tree-removal-service-in-marietta-ga/",
+      "permanent": true
+    },
+    {
+      "source": "/tree-removal-service-marietta/",
+      "destination": "/tree-removal-service-in-marietta-ga/",
+      "permanent": true
+    },
+    {
+      "source": "/tree-removal-trimming-stump-grinding-marietta-ga",
+      "destination": "/tree-removal-service-in-marietta-ga/",
+      "permanent": true
+    },
+    {
+      "source": "/tree-removal-trimming-stump-grinding-marietta-ga/",
+      "destination": "/tree-removal-service-in-marietta-ga/",
+      "permanent": true
+    },
+    {
+      "source": "/stump-grinding-removal",
+      "destination": "/stump-grinding-removal-services/",
+      "permanent": true
+    },
+    {
+      "source": "/stump-grinding-removal/:path*",
+      "destination": "/stump-grinding-removal-services/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!api/)(?!assets/)(?!.*\\.[a-zA-Z0-9]+$).*[^/])",
+      "destination": "/:path/",
+      "permanent": true
+    }
   ]
 }
