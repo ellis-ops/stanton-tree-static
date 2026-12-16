@@ -26,8 +26,18 @@
       "permanent": true
     },
     {
-      "source": "/stump-grinding-removal/:path*",
-      "destination": "/stump-grinding-removal-services/:path*",
+      "source": "/stump-grinding-removal/",
+      "destination": "/stump-grinding-removal-services/",
+      "permanent": true
+    },
+    {
+      "source": "/stump-grinding-removal/stump-grinding-alpharetta-ga",
+      "destination": "/stump-grinding-removal-services/stump-grinding-alpharetta-ga/",
+      "permanent": true
+    },
+    {
+      "source": "/stump-grinding-removal/stump-grinding-alpharetta-ga/",
+      "destination": "/stump-grinding-removal-services/stump-grinding-alpharetta-ga/",
       "permanent": true
     },
     {
