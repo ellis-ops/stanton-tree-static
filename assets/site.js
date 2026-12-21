@@ -1,7 +1,8 @@
 /* Clean, hand-written JS for the static Stanton Tree Service site.
    Builds a custom mobile menu (the original Elementor menu JS was stripped during
    malware cleanup). Clones the existing menu links into our own overlay panel so it
-   always works, regardless of Elementor's internal CSS. No external calls — safe. */
+   always works, regardless of Elementor's internal CSS. No external calls, with one
+   exception added 21 Dec 2026: the Google favorites block at the end of this file. */
 (function () {
   function onReady(fn) {
     if (document.readyState !== 'loading') fn();
@@ -175,4 +176,54 @@
       });
     });
   });
+})();
+
+/* Google "Add to favorites" strip on blog posts and the blog list (Stefan, 21 Dec 2026:
+   "Add the button to all our websites"). Google Search Central, "Favorites" (called
+   "Preferred sources" until 1 Dec 2026): a reader who adds the site is more likely to be
+   shown our pages in Google's AI answers, Top Stories and Discover.
+   This block is the ONE place in this file that calls an outside address: it loads Google's
+   own button script from news.google.com, only on blog pages and only after the page has
+   finished loading. The plain link shows until Google's button is drawn, and stays if the
+   script is blocked. Service, city and contact pages are left alone. */
+(function () {
+  function start() {
+    var main = document.querySelector('main#content');
+    if (!main || document.getElementById('stanton-fav')) return;
+    var isBlog = main.classList.contains('type-post') || /^\/blog\/?$/.test(location.pathname);
+    if (!isBlog) return;
+
+    var style = document.createElement('style');
+    style.textContent =
+      '#stanton-fav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 28px;margin:44px 0 40px;padding:20px 0;border-top:1px solid #dfe6e1;border-bottom:1px solid #dfe6e1;}' +
+      '#stanton-fav p{flex:1 1 300px;margin:0;font-size:16px;line-height:1.5;color:#243b2e;}' +
+      '#stanton-fav .stanton-fav-action{flex:0 0 auto;min-height:40px;display:flex;align-items:center;}' +
+      '#stanton-fav .stanton-fav-link{display:inline-flex;align-items:center;height:40px;padding:0 18px;border:1px solid #b9c7be;border-radius:20px;background:#fff;color:#243b2e;font-size:14px;font-weight:600;text-decoration:none;}' +
+      '#stanton-fav .stanton-fav-link:hover{border-color:#243b2e;}' +
+      '#stanton-fav [google-favorites-btn][data-initialized]+.stanton-fav-link{display:none;}' +
+      // The blog list has no side padding of its own, so the strip brings its own there.
+      '#stanton-fav.stanton-fav-list{width:calc(100% - 40px);max-width:1100px;margin-left:auto;margin-right:auto;}';
+    document.head.appendChild(style);
+
+    var box = document.createElement('aside');
+    box.id = 'stanton-fav';
+    if (!main.classList.contains('type-post')) box.className = 'stanton-fav-list';
+    box.setAttribute('aria-label', 'Add Stanton Tree Service to your Google favorites');
+    box.innerHTML =
+      '<p>Like these guides? Add Stanton Tree Service to your favorites on Google to see more of them when you search.</p>' +
+      '<div class="stanton-fav-action"><div google-favorites-btn data-lang="en"></div>' +
+      '<a class="stanton-fav-link" href="https://www.google.com/preferences/favorites?q=stantontreeservice.com" target="_blank" rel="noopener noreferrer">Add to favorites on Google</a></div>';
+    (main.querySelector('.page-content') || main).appendChild(box);
+
+    function loadGoogle() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://news.google.com/swg/js/v1/publisher.js';
+      document.head.appendChild(s);
+    }
+    if (document.readyState === 'complete') setTimeout(loadGoogle, 1200);
+    else window.addEventListener('load', function () { setTimeout(loadGoogle, 1200); });
+  }
+  if (document.readyState !== 'loading') start();
+  else document.addEventListener('DOMContentLoaded', start);
 })();
